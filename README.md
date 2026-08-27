@@ -93,12 +93,12 @@ flowchart LR
     Q{"How is the<br/>role paid?"}
     Q -->|"base + equity<br/>no quota"| E["ENGINEER<br/>FDE, Applied AI Engineer"]
     Q -->|"OTE + commission"| S["SELLER<br/>Solutions / Sales Engineer"]
-    Q -->|"sometimes both"| A["ARCHITECT<br/>straddles, 75% carry quota"]
+    Q -->|"sometimes both"| A["ARCHITECT<br/>straddles, 38% carry quota"]
 ```
 
 **FDEs are paid like engineers. Sales engineers are paid like sellers. The compensation instrument classifies more reliably than the title does**, because titles are marketing and pay structure is a commitment.
 
-The exception proves it. The one commission-carrying role in my FDE sweep is Decagon's *Field Engineer* — "own the technical win… partnering with Account Executives." That's a sales-engineering job wearing a field-engineering title, and the flag catches what the title hides.
+Watch what it catches that a title search misses. Decagon's *Field Engineer* — "own the technical win… partnering with Account Executives" — carries commission. It never appears in a search for "forward deployed," and it reads like an engineering role, but it is paid like a seller. Run the check on any posting whose title you are unsure about.
 
 ### Anthropic's three adjacent roles are a natural experiment
 
